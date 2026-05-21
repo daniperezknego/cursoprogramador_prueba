@@ -1,3 +1,7 @@
 queso
 shampoo
-jabon
+jabón
+
+palta
+pan
+papa
